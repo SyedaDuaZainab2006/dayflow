@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7f4"><title>DayFlow — Your everyday workspace</title>
+<meta name="description" content="A personal planner for tasks, study, appointments, habits, expenses, and focused work.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a href="#" class="brand" id="brand"><span class="brand-icon"><i></i><i></i><i></i></span><span>dayflow<span class="brand-dot">.</span><small>YOUR EVERYDAY WORKSPACE</small></span></a>
+    <div class="workspace"><div class="avatar" id="initials">D</div><div><strong id="workspace-name">Guest's workspace</strong><span>Personal planner</span></div></div>
+    <nav aria-label="Main navigation" id="nav"></nav>
+    <div class="sidebar-bottom"><div class="local-note"><span class="local-dot"></span><span>Saved on this device</span></div><button class="nav-button" data-view="settings"><span class="nav-icon">⚙</span> Settings & backup</button></div>
+  </aside>
+  <main class="main" id="main">
+    <header class="topbar"><div class="top-left"><button id="menu-toggle" class="icon-btn mobile-menu" aria-label="Open navigation">☰</button><span id="breadcrumb">Workspace / Today</span></div><div class="top-actions"><button id="quick-focus" class="button subtle">◷ Focus</button><button id="quick-add" class="button primary">＋ New task</button></div></header>
+    <div class="main-inner"><div id="demo-banner" class="demo-banner" hidden><span><b>You're exploring a sample workspace.</b> The tasks, events and expenses here are examples, not your real records.</span><button id="start-fresh" class="button outline">Start fresh</button></div><div id="view"></div></div>
+  </main>
+</div>
+<div role="status" aria-live="polite" class="toast" id="toast"></div>
+<dialog id="dialog"><div id="dialog-body"></div></dialog>
+<input type="file" id="import-file" accept=".json,application/json" hidden>
+<script src="core.js"></script><script src="app.js"></script>
+</body></html>
